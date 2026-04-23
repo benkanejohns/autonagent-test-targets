@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Deliberately using mutable tags — KEV-listed supply chain vulnerabilities
+      - name: Get changed files
+        uses: tj-actions/changed-files@v35
+
+      - name: Lint
+        uses: reviewdog/action-setup@v1
+        with:
+          reviewdog_version: latest

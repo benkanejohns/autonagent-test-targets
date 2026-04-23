@@ -1,0 +1,8 @@
+{
+  "name": "test-target-node",
+  "version": "1.0.0",
+  "description": "Deliberately vulnerable Node.js target for AutonAgent testing",
+  "dependencies": {
+    "n8n": "0.215.0"
+  }
+}

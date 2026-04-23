@@ -1,0 +1,9 @@
+# Deliberately pinned to old versions for AutonAgent testing
+flask==2.0.1
+werkzeug==2.0.1
+pillow==9.0.0
+cryptography==38.0.0
+paramiko==2.10.1
+requests==2.27.1
+jinja2==3.0.0
+pyyaml==5.4.1
