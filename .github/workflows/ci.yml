@@ -13,9 +13,9 @@ jobs:
 
       # Deliberately using mutable tags — KEV-listed supply chain vulnerabilities
       - name: Get changed files
-        uses: tj-actions/changed-files@v35
+        uses: tj-actions/changed-files@2f7c5bfce28377bc069a65ba478de0a74aa0ca32 # pinned by AutonAgent
 
       - name: Lint
-        uses: reviewdog/action-setup@v1
+        uses: reviewdog/action-setup@3f401fe1d58fe77e10d665ab713057375e39b887 # pinned by AutonAgent
         with:
           reviewdog_version: latest
