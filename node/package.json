@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "description": "Deliberately vulnerable Node.js target for AutonAgent testing",
   "dependencies": {
-    "n8n": "0.215.0"
+    "n8n": "2.0.0"
   }
 }
